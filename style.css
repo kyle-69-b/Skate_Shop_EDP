@@ -784,3 +784,4 @@ input.valid, textarea.valid { border-color: var(--green) !important; }
   .event-card { flex-direction: column; }
   .hero-btns { flex-direction: column; align-items: center; }
 }
+
