@@ -204,22 +204,22 @@ function initKeyboardEvents() {
    PRODUCT DATA
    ============================================================ */
 const products = [
-  { id: 1,  name: 'Street Crusher 8.0',   brand: 'Powell Peralta', price: 2800, image: '/assets/images/image.png', category: 'decks',   badge: 'new'  },
-  { id: 2,  name: 'Pro Deck Series 7.75', brand: 'Santa Cruz',     price: 3200, image: '/assets/images/santacruz.png', category: 'decks',   badge: null   },
-  { id: 3,  name: 'Graphic Deck 8.25',    brand: 'Element',        price: 2600, oldPrice: 3000, image: '/assets/images/element.png', category: 'decks', badge: 'sale' },
-  { id: 4,  name: 'Titanium 149mm',       brand: 'Independent',    price: 1500, image: '/assets/images/independent.png', category: 'trucks',  badge: 'new'  },
-  { id: 5,  name: 'Stage 11 Hollow',      brand: 'Thunder',        price: 1800, image: '/assets/images/thunder.png', category: 'trucks',  badge: null   },
-  { id: 6,  name: 'Venture 5.0 Lo',       brand: 'Venture',        price: 1400, oldPrice: 1700, image: '/assets/images/ve ture.png', category: 'trucks', badge: 'sale' },
-  { id: 7,  name: 'Street Tech 52mm',     brand: 'Spitfire',       price: 900,  image: '/assets/images/spitfire.png', category: 'wheels',  badge: 'new'  },
-  { id: 8,  name: 'Formula Four 54mm',    brand: 'Spitfire',       price: 1100, emoji: '🔵', category: 'wheels',  badge: null   },
-  { id: 9,  name: 'OJ 56mm Hard',         brand: 'OJ Wheels',      price: 850,  oldPrice: 1000, emoji: '🔵', category: 'wheels', badge: 'sale' },
-  { id: 10, name: 'Era Classic',          brand: 'Vans',           price: 3500, emoji: '👟', category: 'shoes',   badge: 'new'  },
-  { id: 11, name: 'Old Skool Pro',        brand: 'Vans',           price: 3800, emoji: '👟', category: 'shoes',   badge: null   },
-  { id: 12, name: 'Busenitz Pro',         brand: 'Adidas',         price: 4200, oldPrice: 4800, emoji: '👟', category: 'shoes',  badge: 'sale' },
-  { id: 13, name: 'Logo Tee — Black',     brand: 'Skate Ave',      price: 750,  emoji: '👕', category: 'apparel', badge: 'new'  },
-  { id: 14, name: 'Street Hoodie',        brand: 'Skate Ave',      price: 1800, emoji: '🧥', category: 'apparel', badge: null   },
-  { id: 15, name: 'Snap Cap',             brand: 'Skate Ave',      price: 600,  oldPrice: 850, emoji: '🧢', category: 'apparel', badge: 'sale' },
-  { id: 16, name: 'Signature Deck 8.5',  brand: 'Baker',          price: 3400, emoji: '🛹', category: 'decks',   badge: 'new'  },
+  { id: 1,  name: 'Street Crusher 8.0',   brand: 'Powell Peralta', price: 2800, image: 'assets/images/image.png', category: 'decks',   badge: 'new'  },
+  { id: 2,  name: 'Pro Deck Series 7.75', brand: 'Santa Cruz',     price: 3200, image: 'assets/images/santacruz.png', category: 'decks',   badge: null   },
+  { id: 3,  name: 'Graphic Deck 8.25',    brand: 'Element',        price: 2600, oldPrice: 3000, image: 'assets/images/element.png', category: 'decks', badge: 'sale' },
+  { id: 4,  name: 'Titanium 149mm',       brand: 'Independent',    price: 1500, image: 'assets/images/titanium.png', category: 'trucks',  badge: 'new'  },
+  { id: 5,  name: 'Stage 11 Hollow',      brand: 'Thunder',        price: 1800, image: 'assets/images/stage11hollow.png', category: 'trucks',  badge: null   },
+  { id: 6,  name: 'Venture 5.0 Lo',       brand: 'Venture',        price: 1400, oldPrice: 1700, image: 'assets/images/venture.png', category: 'trucks', badge: 'sale' },
+  { id: 7,  name: 'Street Tech 52mm',     brand: 'Spitfire',       price: 900,  image: 'assets/images/spitfire.png', category: 'wheels',  badge: 'new'  },
+  { id: 8,  name: 'Formula Four 54mm',    brand: 'Spitfire',       price: 1100, image: 'assets/images/formulafour.png', category: 'wheels',  badge: null   },
+  { id: 9,  name: 'OJ 56mm Hard',         brand: 'OJ Wheels',      price: 850,  oldPrice: 1000, image: 'assets/images/oj56mm.png', category: 'wheels', badge: 'sale' },
+  { id: 10, name: 'Era Classic',          brand: 'Vans',           price: 3500, image: 'assets/images/vanseraclassic.png', category: 'shoes',   badge: 'new'  },
+  { id: 11, name: 'Old Skool Pro',        brand: 'Vans',           price: 3800, image: 'assets/images/vansoldschool.png', category: 'shoes',   badge: null   },
+  { id: 12, name: 'Busenitz Pro',         brand: 'Adidas',         price: 4200, oldPrice: 4800, image: 'assets/images/busenitzpro.png', category: 'shoes',  badge: 'sale' },
+  { id: 13, name: 'Logo Tee — Black',     brand: 'Skate Ave',      price: 750,  image: 'assets/images/logoteeblack.png', category: 'apparel', badge: 'new'  },
+  { id: 14, name: 'Street Hoodie',        brand: 'Skate Ave',      price: 1800, image: 'assets/images/hoodie.png', category: 'apparel', badge: null   },
+  { id: 15, name: 'Snap Cap',             brand: 'Skate Ave',      price: 600,  oldPrice: 850, image: 'assets/images/snapcap.png', category: 'apparel', badge: 'sale' },
+  { id: 16, name: 'Signature Deck 8.5',  brand: 'Baker',          price: 3400, image: 'assets/images/signaturedeck.png', category: 'decks',   badge: 'new'  },
 ];
 
 let activeFilter = 'all'; // tracks current category filter
@@ -369,7 +369,9 @@ function updateCartUI() {
   } else {
     cartItems.innerHTML = cart.map(item => `
       <div class="cart-item">
-        <div class="cart-item-icon">${item.emoji}</div>
+        <div class="cart-item-icon">
+          ${item.image ? `<img src="${item.image}" alt="${item.name}" class="cart-item-thumb">` : item.emoji ? item.emoji : ''}
+        </div>
         <div class="cart-item-info">
           <div class="cart-item-name">${item.name}${item.qty > 1 ? ` <em>×${item.qty}</em>` : ''}</div>
           <div class="cart-item-price">₱${(item.price * item.qty).toLocaleString()}</div>
